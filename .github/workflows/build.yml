@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - run: unzip DhikrApp.zip && cd DhikrApp && gradle assembleDebug
+      - run: unzip DhikrApp-5.zip && cd DhikrApp && gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: dhikr-apk
